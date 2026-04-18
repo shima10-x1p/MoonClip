@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "MoonClip (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "MoonClip (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
